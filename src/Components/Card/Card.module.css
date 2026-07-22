@@ -1,0 +1,189 @@
+.card {
+    background-color: #202020;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    transition: 0.3s all;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.cardHome {
+    composes: card;
+}
+
+.cardHome:hover {
+    background-color: #2d2d2d;
+    transform: scale(1.015);
+}
+
+.cardHome:active {
+    transform: scale(0.975);
+}
+
+.cardHome img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    max-width: 100%;
+    -webkit-user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.cardHome div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 15px 3px 7px;
+    cursor: pointer;
+}
+
+.gameCard {
+    composes: card;
+    width: 285px;
+    margin: auto;
+}
+
+.card:hover {
+    background-color: #2d2d2d;
+    transform: scale(1.015);
+}
+
+.card:active {
+    transform: scale(0.975);
+}
+
+.card img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    -webkit-user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.card div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+}
+
+.tombraider .name {
+    font-size: 23px;
+}
+
+.name {
+    color: white;
+    padding: 0 15px 15px 15px;
+    font-family: "GT Bold";
+    font-size: 1.2em;
+    cursor: pointer;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.name,
+.img {
+    cursor: pointer;
+}
+
+.price {
+    color: white;
+    font-family: "GT Medium";
+    margin-top: auto;
+    padding: 0;
+}
+
+.price div {
+    color: #999;
+    padding: 8px 0;
+}
+
+.like {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    width: 18px;
+    bottom: 5%;
+    right: 4.5%;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.like * {
+    pointer-events: none;
+}
+
+.likeSVG {
+    transition: 0.2s all;
+}
+
+
+.likeSVG:focus {
+    transform: scale(1.25);
+}
+
+@media screen and (max-width: 1700px) {
+    .name {
+        padding-right: 20px;
+    }
+}
+
+@media screen and (max-width: 1240px) {
+    .name {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 975px) {
+    .name {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .name {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .name {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .name {
+        font-size: 40px;
+    }
+
+    .card img {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 475px) {
+    .name {
+        font-size: 34px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .name {
+        font-size: 26px;
+    }
+}
+
+

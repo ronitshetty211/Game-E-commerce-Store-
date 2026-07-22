@@ -1,0 +1,175 @@
+.createAccountContainer {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: "GT Regular", -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.createAccountCard {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.logoSection {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  fill: #fff;
+  margin-bottom: 15px;
+}
+
+.logoSection h1 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  font-family: "GT Medium", sans-serif;
+}
+
+.logoSection p {
+  color: #cccccc;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.createAccountForm {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.inputGroup label {
+  display: block;
+  color: #fff;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.inputGroup input[type="date"] {
+  color-scheme: dark;
+}
+
+.inputGroup input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: #92f;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(146, 255, 255, 0.1);
+}
+
+.inputGroup input::placeholder {
+  color: #888;
+}
+
+.createAccountButton {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #92f 0%, #8a2be2 100%);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.createAccountButton:hover {
+  background: linear-gradient(135deg, #a0f 0%, #9932cc 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(146, 255, 255, 0.2);
+}
+
+.createAccountButton:active {
+  transform: translateY(0);
+}
+
+.errorMessage {
+  background: rgba(255, 0, 0, 0.1);
+  border: 1px solid rgba(255, 0, 0, 0.3);
+  color: #ff6b6b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.successMessage {
+  background: rgba(0, 255, 0, 0.1);
+  border: 1px solid rgba(0, 255, 0, 0.3);
+  color: #4ade80;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.backButton {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  color: #cccccc;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.backButton:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #92f;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .createAccountCard {
+    padding: 30px 20px;
+    margin: 10px;
+  }
+  
+  .logoSection h1 {
+    font-size: 1.5rem;
+  }
+}
